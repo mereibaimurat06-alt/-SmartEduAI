@@ -1,0 +1,36 @@
+.info-page {display:grid; gap:16px}
+.info-page .card > :last-child {margin-bottom:0}
+.info-hero {display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:22px; align-items:center}
+.info-hero img {display:block; width:100%; max-height:290px; object-fit:contain; border-radius:8px; background:var(--bg)}
+.info-grid {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px}
+.info-grid h2 {font-size:20px}
+.info-links {padding-inline-start:20px}
+.info-flow {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px 20px; margin:0; padding:0; list-style:none}
+.info-flow li {position:relative; display:grid; align-content:start; gap:5px; min-width:0; padding:12px; border:1px solid var(--line); border-radius:8px; background:var(--bg)}
+.info-flow .tile-icon, .info-flow p {margin:0}
+.info-flow strong {color:var(--navy)}
+.info-arrow {position:absolute; inset-inline-end:-21px; top:20px; color:var(--navy)}
+.info-flow li:nth-child(3) .info-arrow {top:auto; inset-inline-end:10px; bottom:-17px; transform:rotate(90deg)}
+.info-faq details {border-top:1px solid var(--line); padding:11px 0}
+.info-faq summary {color:var(--navy); font-weight:700; cursor:pointer}
+.info-faq p {margin:8px 0 0}
+@media (min-width:761px) {
+    .info-flow li:nth-child(4) {grid-column:3; grid-row:2}
+    .info-flow li:nth-child(5) {grid-column:2; grid-row:2}
+    .info-flow li:nth-child(6) {grid-column:1; grid-row:2}
+    .info-flow li:nth-child(4) .info-arrow,
+    .info-flow li:nth-child(5) .info-arrow {inset-inline-start:-21px; inset-inline-end:auto; transform:rotate(180deg)}
+}
+@media (max-width:1000px) {
+    .info-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px) {
+    .info-hero {grid-template-columns:minmax(0,1fr)}
+    .info-flow {grid-template-columns:minmax(0,1fr); gap:14px}
+    .info-flow li {grid-template-columns:auto minmax(0,1fr); column-gap:10px; align-items:center}
+    .info-flow p {grid-column:2}
+    .info-flow .info-arrow, .info-flow li:nth-child(3) .info-arrow {top:auto; inset-inline-end:12px; bottom:-18px; transform:rotate(90deg)}
+}
+@media (max-width:530px) {
+    .info-grid {grid-template-columns:minmax(0,1fr)}
+}

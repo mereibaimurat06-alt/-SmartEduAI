@@ -1,0 +1,47 @@
+{
+  "subject": "mathematics",
+  "dataset": "assistments",
+  "test_predictions": 3401,
+  "models": {
+    "majority_class": {
+      "accuracy": 0.6030579241399588,
+      "precision": 0.6030579241399588,
+      "recall": 1.0,
+      "f1": 0.7523844460748349,
+      "roc_auc": 0.5,
+      "log_loss": 14.30724259785597,
+      "binary_crossentropy": 14.30724259785597,
+      "brier": 0.39694207586004115
+    },
+    "historical_accuracy": {
+      "accuracy": 0.6662746251102617,
+      "precision": 0.6942324003392706,
+      "recall": 0.7981472452462214,
+      "f1": 0.7425720117940576,
+      "roc_auc": 0.6872602343933402,
+      "log_loss": 0.6199382987046057,
+      "binary_crossentropy": 0.6199382987046057,
+      "brier": 0.2152142337260209
+    },
+    "logistic_regression": {
+      "accuracy": 0.664804469273743,
+      "precision": 0.6766188445133773,
+      "recall": 0.8508044856167724,
+      "f1": 0.7537796976241901,
+      "roc_auc": 0.693502356574029,
+      "log_loss": 0.6154520998020044,
+      "binary_crossentropy": 0.6154520998020044,
+      "brier": 0.21310346221261176
+    },
+    "lstm": {
+      "accuracy": 0.7009703028521024,
+      "precision": 0.7054848966613673,
+      "recall": 0.8654314968308142,
+      "f1": 0.7773155244142763,
+      "roc_auc": 0.7547312060963939,
+      "log_loss": 0.5690020381780669,
+      "binary_crossentropy": 0.5690020381780669,
+      "brier": 0.1932571833755194
+    }
+  }
+}

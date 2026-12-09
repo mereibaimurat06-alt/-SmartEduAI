@@ -1,0 +1,1 @@
+Notebook imports no repository checkout. Embedded LSTM, LSTM+Attention, SAKT and AKT passed CPU train-on-batch smoke. Checkpoint reload and EdNet bundle masking verified. No full-data/GPU metrics were produced.

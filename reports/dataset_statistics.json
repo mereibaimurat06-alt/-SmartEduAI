@@ -1,0 +1,32 @@
+{
+  "assistments": {
+    "interactions": 22204,
+    "students": 1000,
+    "questions": 8042,
+    "skills": 133,
+    "accuracy": 0.6421815889029003,
+    "subjects": {
+      "mathematics": 22204
+    },
+    "splits": {
+      "test": 150,
+      "train": 700,
+      "validation": 150
+    }
+  },
+  "ednet": {
+    "interactions": 18875,
+    "students": 1000,
+    "questions": 4279,
+    "skills": 883,
+    "accuracy": 0.5217483443708609,
+    "subjects": {
+      "english": 18875
+    },
+    "splits": {
+      "test": 150,
+      "train": 700,
+      "validation": 150
+    }
+  }
+}

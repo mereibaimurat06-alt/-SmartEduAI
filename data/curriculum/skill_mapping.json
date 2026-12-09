@@ -1,0 +1,41 @@
+{
+  "mathematics": {
+    "fractions": {
+      "dataset": "assistments",
+      "skill": "assistments:280",
+      "status": "verified_content_overlap",
+      "scope": "Addition of like and unlike fractions only. The external skill also includes subtraction.",
+      "evidence": [
+        "Kazakhstan Grade 5 objectives 5.1.2.17 and 5.1.2.18",
+        "ASSISTments 2009-2010 corrected CSV: skill_id=280, skill_name=Addition and Subtraction Fractions"
+      ]
+    },
+    "equivalent-fractions": {
+      "dataset": "assistments", "skill": "assistments:48", "status": "curriculum_candidate",
+      "objective": ["5.1.2.14", "5.1.2.15"], "scope": "Equivalent fractions; reducing and rewriting fractions."
+    },
+    "ordering-fractions": {
+      "dataset": "assistments", "skill": "assistments:50", "status": "curriculum_candidate",
+      "objective": ["5.1.2.16"], "scope": "Order fractions; comparison portion of the objective."
+    },
+    "multiplying-fractions": {
+      "dataset": "assistments", "skill": "assistments:67", "status": "curriculum_candidate",
+      "objective": ["5.1.2.21"], "scope": "Fraction multiplication; mixed-number coverage requires item review."
+    },
+    "dividing-fractions": {
+      "dataset": "assistments", "skill": "assistments:61", "status": "curriculum_candidate",
+      "objective": ["5.1.2.23"], "scope": "Fraction division; mixed-number coverage requires item review."
+    },
+    "fraction-form-conversion": {
+      "dataset": "assistments", "skill": "assistments:47", "status": "curriculum_candidate",
+      "objective": ["5.1.2.25"], "scope": "Fractions, decimals and percent conversions; evaluate item scope before mapping."
+    }
+  },
+  "english": {
+    "present-simple": {
+      "dataset": "ednet",
+      "status": "unverified",
+      "evidence": ["Public EdNet KT1 Contents exposes numeric tags without a verified Present Simple crosswalk."]
+    }
+  }
+}

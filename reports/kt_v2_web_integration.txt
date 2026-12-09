@@ -1,0 +1,1 @@
+Health, admin dashboard, selected metrics, Excel export, rule fallback and actual v2 inference via Flask verified. Inference used an in-memory mapping, leaving production empty.

@@ -1,0 +1,24 @@
+{
+  "assistments": {
+    "source": "https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data/skill-builder-data-2009-2010",
+    "artifact": "skill_builder_corrected.csv",
+    "sha256": "162ef8d2d28bcbfea6591a282994062bd8d5eaa00636544292a0d268dca6e5da",
+    "available_students": 4217,
+    "interactions_by_label": {
+      "incorrect": 42581,
+      "correct": 72717
+    }
+  },
+  "ednet": {
+    "source": "https://github.com/riiid/ednet#kt1",
+    "artifact": "kt1.zip",
+    "sha256": "6ea0cb2e571d0d3758d4855580d45ee4cfb3723c3056f712fe64a3d35949ff09",
+    "available_students": 5099,
+    "interactions_by_label": {
+      "incorrect": 55039,
+      "correct": 63197
+    },
+    "crc_verified_source_files": 5100,
+    "selection": "first 5100 complete student files in KT1 archive order"
+  }
+}

@@ -1,0 +1,536 @@
+# Russian translations for SmartEdu.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the SmartEdu project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: SmartEdu VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-10 03:50+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: ru\n"
+"Language-Team: ru <LL@li.org>\n"
+"Plural-Forms: nplurals=3; plural=n % 10 == 1 && n % 100 != 11 ? 0 : n % "
+"10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "A clear next step after every lesson."
+msgstr "После каждого урока есть понятный следующий шаг."
+
+msgid "A personal learning path for every student"
+msgstr "Индивидуальный путь обучения для каждого ученика"
+
+msgid "About"
+msgstr "О платформе"
+
+msgid "Accuracy"
+msgstr "Доля правильных ответов"
+
+msgid "Accuracy over time"
+msgstr "Динамика правильных ответов"
+
+msgid "Adaptive test"
+msgstr "Адаптивный тест"
+
+msgid "Add question"
+msgstr "Добавить вопрос"
+
+msgid "Administration"
+msgstr "Администрирование"
+
+msgid "All subjects"
+msgstr "Все предметы"
+
+msgid "Answer breakdown"
+msgstr "Распределение ответов"
+
+msgid "Answer review"
+msgstr "Разбор ответов"
+
+msgid "Answers"
+msgstr "Ответы"
+
+msgid "Apply"
+msgstr "Применить"
+
+msgid "Artifact available"
+msgstr "Файл модели доступен"
+
+msgid "Assignment saved."
+msgstr "Задание сохранено."
+
+msgid "Assignments"
+msgstr "Задания"
+
+msgid "Audit log"
+msgstr "Журнал аудита"
+
+msgid "Average response time"
+msgstr "Среднее время ответа"
+
+msgid "Browse subjects"
+msgstr "Посмотреть предметы"
+
+msgid "Catalog entry. Lessons are in preparation."
+msgstr "Предмет в каталоге. Уроки готовятся."
+
+msgid "Check answer"
+msgstr "Проверить ответ"
+
+msgid "Check the form fields or use a different email address."
+msgstr "Проверьте поля формы или используйте другой адрес почты."
+
+msgid "Check your understanding"
+msgstr "Проверьте свои знания"
+
+msgid "Choose a grade to see the subject catalog."
+msgstr "Выберите класс, чтобы открыть каталог предметов."
+
+msgid "Choose an option"
+msgstr "Выберите вариант"
+
+msgid "Choose questions"
+msgstr "Выбрать вопросы"
+
+msgid ""
+"Choose your grade when registering. Open Subjects to find available "
+"lessons and start a test."
+msgstr ""
+"При регистрации выберите свой класс. Откройте «Предметы», чтобы найти "
+"уроки и начать тест."
+
+msgid "Class"
+msgstr "Группа класса"
+
+msgid "Class journal"
+msgstr "Журнал класса"
+
+msgid "Code"
+msgstr "Код"
+
+msgid "Complete lesson"
+msgstr "Завершить урок"
+
+msgid "Completed"
+msgstr "Завершено"
+
+msgid "Confirm password"
+msgstr "Подтвердите пароль"
+
+msgid "Consolidation"
+msgstr "Закрепление"
+
+msgid "Correct"
+msgstr "Верно"
+
+msgid "Correct answer"
+msgstr "Правильный ответ"
+
+msgid "Correct answers"
+msgstr "Правильные ответы"
+
+msgid "Create assignment"
+msgstr "Создать задание"
+
+msgid "Create class"
+msgstr "Создать класс"
+
+msgid "Create teacher"
+msgstr "Создать учителя"
+
+msgid "Dashboard"
+msgstr "Личный кабинет"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Diagnostic test"
+msgstr "Диагностический тест"
+
+msgid "Difficulty"
+msgstr "Сложность"
+
+msgid "Download Excel"
+msgstr "Скачать Excel"
+
+msgid "Download PDF"
+msgstr "Скачать PDF"
+
+msgid "Edit lesson"
+msgstr "Редактировать урок"
+
+msgid "Email or password is incorrect."
+msgstr "Неверная почта или пароль."
+
+msgid ""
+"Email recovery is unavailable. Contact the administrator for account "
+"assistance."
+msgstr ""
+"Восстановление по почте недоступно. За помощью с аккаунтом обратитесь к "
+"администратору."
+
+msgid "Enroll student"
+msgstr "Зачислить ученика"
+
+msgid "Explanation"
+msgstr "Объяснение"
+
+msgid "Extension"
+msgstr "Углубление"
+
+msgid "External skill evaluation"
+msgstr "Оценка на внешнем наборе по навыку"
+
+msgid "Extra support"
+msgstr "Дополнительная поддержка"
+
+msgid "Favorites"
+msgstr "Избранное"
+
+msgid "Feedback"
+msgstr "Комментарий"
+
+msgid "Fill in"
+msgstr "Заполнить пропуск"
+
+msgid "Find your grade"
+msgstr "Выберите свой класс"
+
+msgid "Finish test"
+msgstr "Завершить тест"
+
+msgid "Follow your study plan"
+msgstr "Следуйте плану обучения"
+
+msgid "For teachers"
+msgstr "Учителям"
+
+msgid "General"
+msgstr "Общий"
+
+msgid "Grade"
+msgstr "Класс"
+
+msgid "Help"
+msgstr "Помощь"
+
+msgid "Hide password"
+msgstr "Скрыть пароль"
+
+msgid "Home"
+msgstr "Главная"
+
+msgid "How learning works"
+msgstr "Как устроено обучение?"
+
+msgid "Humanities"
+msgstr "Гуманитарный"
+
+msgid "In progress"
+msgstr "В процессе"
+
+msgid "Incorrect"
+msgstr "Неверно"
+
+msgid "Incorrect answers"
+msgstr "Неправильные ответы"
+
+msgid "Incorrect option"
+msgstr "Неправильный вариант"
+
+msgid "Interface language"
+msgstr "Язык интерфейса"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Learning has not started yet."
+msgstr "Обучение ещё не началось."
+
+msgid "Learning objective"
+msgstr "Цель обучения"
+
+msgid "Learning results"
+msgstr "Результаты обучения"
+
+msgid "Lesson"
+msgstr "Урок"
+
+msgid "Lesson details"
+msgstr "Об уроке"
+
+msgid "Lessons available"
+msgstr "доступных уроков"
+
+msgid "Lower secondary"
+msgstr "Основная школа"
+
+msgid "Model is not trained yet"
+msgstr "Модель ещё не обучена"
+
+msgid "Model prediction"
+msgstr "Прогноз модели"
+
+msgid "Model status"
+msgstr "Состояние модели"
+
+msgid "Name"
+msgstr "Имя"
+
+msgid "Navigation"
+msgstr "Навигация"
+
+msgid "Next question"
+msgstr "Следующий вопрос"
+
+msgid "No assignments yet."
+msgstr "Заданий пока нет."
+
+msgid "No classes assigned."
+msgstr "Классы пока не назначены."
+
+msgid "No entries yet."
+msgstr "Записей пока нет."
+
+msgid "No favorites yet."
+msgstr "Избранных уроков пока нет."
+
+msgid "No students enrolled."
+msgstr "В классе пока нет учеников."
+
+msgid "Numeric"
+msgstr "Числовой ответ"
+
+msgid "Open question"
+msgstr "Открытый вопрос"
+
+msgid "Order the options using their labels, separated by spaces."
+msgstr "Введите метки вариантов по порядку через пробел."
+
+msgid "Password"
+msgstr "Пароль"
+
+msgid "Password help"
+msgstr "Помощь с паролем"
+
+msgid "Pending review"
+msgstr "Ожидает проверки"
+
+msgid "Practice"
+msgstr "Практика"
+
+msgid "Previous question"
+msgstr "Предыдущий вопрос"
+
+msgid "Primary school"
+msgstr "Начальная школа"
+
+msgid "Privacy"
+msgstr "Конфиденциальность"
+
+msgid "Profile"
+msgstr "Профиль"
+
+msgid "Question"
+msgstr "Вопрос"
+
+msgid "Question bank"
+msgstr "Банк вопросов"
+
+msgid "Questions"
+msgstr "Вопросы"
+
+msgid "Read a lesson and practise with tasks matched to your recent answers."
+msgstr ""
+"Прочитайте урок и выполните задания, подобранные по вашим последним "
+"ответам."
+
+msgid "Recent tests"
+msgstr "Последние тесты"
+
+msgid "Register"
+msgstr "Регистрация"
+
+msgid "Remember me"
+msgstr "Запомнить меня"
+
+msgid "Remove favorite"
+msgstr "Удалить из избранного"
+
+msgid "Request data deletion"
+msgstr "Запросить удаление данных"
+
+msgid "Result"
+msgstr "Результат"
+
+msgid "Review lesson"
+msgstr "Повторить урок"
+
+msgid "Review test"
+msgstr "Тест для повторения"
+
+msgid "Review your results and share progress with your assigned teacher."
+msgstr "Просматривайте результаты и обсуждайте прогресс с закреплённым учителем."
+
+msgid "Rule-based recommendation"
+msgstr "Рекомендация по правилам"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Save and continue"
+msgstr "Сохранить и продолжить"
+
+msgid "Save failed"
+msgstr "Не удалось сохранить"
+
+msgid "Save to favorites"
+msgstr "Добавить в избранное"
+
+msgid "Saved"
+msgstr "Сохранено"
+
+msgid "Scheduled"
+msgstr "Запланировано"
+
+msgid "School language"
+msgstr "Язык обучения"
+
+msgid "School learning platform"
+msgstr "Школьная образовательная платформа"
+
+msgid "School students working together in class"
+msgstr "Школьники вместе работают на уроке"
+
+msgid "Show password"
+msgstr "Показать пароль"
+
+msgid "Sign in"
+msgstr "Войти"
+
+msgid "Sign out"
+msgstr "Выйти"
+
+msgid "Single choice"
+msgstr "Один вариант"
+
+msgid "Skip to content"
+msgstr "Перейти к содержимому"
+
+msgid ""
+"SmartEdu stores your name, email, grade, language preferences, and "
+"learning activity. Your assigned teacher can view learning results. You "
+"can submit a deletion request from your profile."
+msgstr ""
+"SmartEdu хранит ваше имя, почту, класс, языковые настройки и учебную "
+"активность. Закреплённый учитель видит результаты обучения. Запросить "
+"удаление данных можно в профиле."
+
+msgid ""
+"SmartEdu uses recent exercise results to recommend lessons and practice "
+"for the student’s grade."
+msgstr ""
+"SmartEdu рекомендует уроки и задания с учётом класса и последних "
+"результатов ученика."
+
+msgid "Start learning"
+msgstr "Начать обучение"
+
+msgid "Start test"
+msgstr "Начать тест"
+
+msgid "Start with a diagnostic test to see which topics need practice."
+msgstr "Пройдите диагностический тест, чтобы определить темы для практики."
+
+msgid "Student"
+msgstr "Ученик"
+
+msgid "Study plan"
+msgstr "План обучения"
+
+msgid ""
+"Study school subjects at your own pace. Find what to review, practise "
+"with interactive tasks, and see how your understanding develops."
+msgstr ""
+"Изучайте школьные предметы в своём темпе. Находите темы для повторения, "
+"выполняйте интерактивные задания и отслеживайте результаты."
+
+msgid "Study track"
+msgstr "Профиль обучения"
+
+msgid "Subject"
+msgstr "Предмет"
+
+msgid "Subject results"
+msgstr "Результаты по предметам"
+
+msgid "Subjects"
+msgstr "Предметы"
+
+msgid "Teacher"
+msgstr "Учитель"
+
+msgid "Teacher dashboard"
+msgstr "Кабинет учителя"
+
+msgid "Term"
+msgstr "Четверть"
+
+msgid "Terms"
+msgstr "Условия использования"
+
+msgid "Text analysis"
+msgstr "Анализ текста"
+
+msgid "The request could not be completed."
+msgstr "Не удалось выполнить запрос."
+
+msgid "This material is available in another language."
+msgstr "Материал доступен на другом языке."
+
+msgid "Topic"
+msgstr "Тема"
+
+msgid "Track your progress"
+msgstr "Отслеживайте свой прогресс"
+
+msgid "Type"
+msgstr "Тип"
+
+msgid "Unanswered"
+msgstr "Без ответа"
+
+msgid "Upper secondary"
+msgstr "Старшая школа"
+
+msgid ""
+"Use SmartEdu for school practice. Learning recommendations are advisory "
+"and may be adjusted by an educator."
+msgstr ""
+"Используйте SmartEdu для учебной практики. Рекомендации носят справочный "
+"характер, учитель может их корректировать."
+
+msgid "View class results, prepare questions, and assign lessons and practice."
+msgstr "Просматривайте результаты класса, готовьте вопросы и назначайте задания."
+
+msgid "Welcome"
+msgstr "Добро пожаловать"
+
+msgid "Worked examples"
+msgstr "Разбор примеров"
+
+msgid "Your answer"
+msgstr "Ваш ответ"
+
+msgid "Your deletion request was recorded."
+msgstr "Ваш запрос на удаление данных зарегистрирован."
+
+msgid "grade"
+msgstr "класс"
+

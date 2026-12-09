@@ -1,0 +1,96 @@
+{
+  "english": {
+    "subject": "english",
+    "dataset": "ednet",
+    "test_predictions": 2566,
+    "models": {
+      "majority_class": {
+        "accuracy": 0.5241621200311769,
+        "precision": 0.5241621200311769,
+        "recall": 1.0,
+        "f1": 0.6878036307849655,
+        "roc_auc": 0.5,
+        "log_loss": 17.150935615008592,
+        "binary_crossentropy": 17.150935615008592,
+        "brier": 0.4758378799688231
+      },
+      "historical_accuracy": {
+        "accuracy": 0.5752143413873734,
+        "precision": 0.5825242718446602,
+        "recall": 0.6691449814126395,
+        "f1": 0.6228373702422145,
+        "roc_auc": 0.5947736178219448,
+        "log_loss": 0.6846036363326893,
+        "binary_crossentropy": 0.6846036363326893,
+        "brier": 0.24531794179556793
+      },
+      "logistic_regression": {
+        "accuracy": 0.5888542478565861,
+        "precision": 0.600415512465374,
+        "recall": 0.6446096654275093,
+        "f1": 0.6217282179992829,
+        "roc_auc": 0.6156882803722952,
+        "log_loss": 0.6725205832734693,
+        "binary_crossentropy": 0.6725205832734693,
+        "brier": 0.23979225149946623
+      },
+      "lstm": {
+        "accuracy": 0.6091192517537023,
+        "precision": 0.6390243902439025,
+        "recall": 0.5843866171003718,
+        "f1": 0.6104854368932039,
+        "roc_auc": 0.6575474426775542,
+        "log_loss": 0.6539961984215983,
+        "binary_crossentropy": 0.6539961984215983,
+        "brier": 0.23048692398551948
+      }
+    }
+  },
+  "mathematics": {
+    "subject": "mathematics",
+    "dataset": "assistments",
+    "test_predictions": 3401,
+    "models": {
+      "majority_class": {
+        "accuracy": 0.6030579241399588,
+        "precision": 0.6030579241399588,
+        "recall": 1.0,
+        "f1": 0.7523844460748349,
+        "roc_auc": 0.5,
+        "log_loss": 14.30724259785597,
+        "binary_crossentropy": 14.30724259785597,
+        "brier": 0.39694207586004115
+      },
+      "historical_accuracy": {
+        "accuracy": 0.6662746251102617,
+        "precision": 0.6942324003392706,
+        "recall": 0.7981472452462214,
+        "f1": 0.7425720117940576,
+        "roc_auc": 0.6872602343933402,
+        "log_loss": 0.6199382987046057,
+        "binary_crossentropy": 0.6199382987046057,
+        "brier": 0.2152142337260209
+      },
+      "logistic_regression": {
+        "accuracy": 0.664804469273743,
+        "precision": 0.6766188445133773,
+        "recall": 0.8508044856167724,
+        "f1": 0.7537796976241901,
+        "roc_auc": 0.693502356574029,
+        "log_loss": 0.6154520998020044,
+        "binary_crossentropy": 0.6154520998020044,
+        "brier": 0.21310346221261176
+      },
+      "lstm": {
+        "accuracy": 0.7009703028521024,
+        "precision": 0.7054848966613673,
+        "recall": 0.8654314968308142,
+        "f1": 0.7773155244142763,
+        "roc_auc": 0.7547312060963939,
+        "log_loss": 0.5690020381780669,
+        "binary_crossentropy": 0.5690020381780669,
+        "brier": 0.1932571833755194
+      }
+    }
+  }
+}

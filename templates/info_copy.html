@@ -1,0 +1,434 @@
+{% set copy = {
+  "kk": {
+    "intro": "SmartEdu — 1–11 сынып оқушыларына арналған оқу платформасы. Ол мектеп пәндерінің каталогын, тақырыптық сабақтарды, диагностика мен жеке жаттығуларды бір жерде біріктіреді. Мұғалім сыныптағы оқу нәтижелерін бақылап, тапсырма бере алады.",
+    "photo": "Мектеп оқушылары",
+    "workflow": "Платформа қалай жұмыс істейді",
+    "sections": [
+      [
+        "target",
+        "Жобаның мақсаты мен міндеттері",
+        "Мақсат — оқушыға келесі оқу қадамын анықтауға көмектесу. Платформа бастапқы білімді бағалайды, жаттығу деңгейін ұсынады және нәтижені оқушы мен мұғалімге көрсетеді."
+      ],
+      [
+        "compass",
+        "Платформаның өзектілігі",
+        "Бір сыныпта оқушылардың дайындық деңгейі әртүрлі болуы мүмкін. Тақырып бойынша кері байланыс қай тұсты қайталау немесе тереңірек меңгеру керек екенін көрсетеді."
+      ],
+      [
+        "graduation-cap",
+        "1–11 сыныптарға арналған мүмкіндіктер",
+        "Каталогта бастауыш, негізгі және жоғары сынып пәндерін көруге болады. Оқушы кабинетінде пәндер сыныпқа, оқу тіліне және қолжетімді бейінге сәйкес көрсетіледі."
+      ],
+      [
+        "library",
+        "Пәндер мен оқу материалдары",
+        "Каталогта математика, тілдер, жаратылыстану және басқа мектеп пәндері бар. Қазіргі интерактивті сабақтар 5-сыныптағы жай бөлшектерді қосу мен ағылшын тіліндегі Present Simple тақырыптарына арналған. Сабақта теория, мысал және жаттығу беріледі."
+      ],
+      [
+        "clipboard-list",
+        "Диагностикалық және интерактивті тесттер",
+        "Диагностика тақырып бойынша бастапқы деңгейді анықтайды. Тесттерде жауап нұсқасын таңдау, сан енгізу және бос орынды толтыру сияқты тапсырмалар кездеседі. Бейімделген жаттығуда кейінгі тапсырманың күрделілігі алдыңғы жауаптарға қарай таңдалады."
+      ],
+      [
+        "layers",
+        "Жеке оқу материалы",
+        "Жүйе жауаптар тарихын талдап, қолдау, негізгі немесе күрделі деңгейге лайық дайын теорияны, мысалдарды және жаттығуларды таңдайды. Жаңа жауаптар түскен сайын ұсыныс өзгеруі мүмкін."
+      ],
+      [
+        "calendar-days",
+        "Жеке оқу жоспары",
+        "Жоспар қосымша жаттығуды қажет ететін тақырыптарға басымдық береді және оқу күндерін ұсынады. Оқушы сабақтың күнін белгілеп, аяқталғанын көрсете алады."
+      ],
+      [
+        "network",
+        "LSTM және Deep Knowledge Tracing",
+        "Deep Knowledge Tracing (DKT) тәсілінде LSTM алдыңғы жауаптар тізбегі арқылы келесі дұрыс жауаптың ықтималдығын бағалайды. Оқушы кабинетінде модель 5-сыныптағы «Жай бөлшектерді қосу» тақырыбында кемінде үш бағаланған диагностикалық жауап болғанда және модель болжам бере алғанда қолданылады. Тарих жеткіліксіз болса немесе болжам қолжетімсіз болса, сол тақырыпта ережелік бейімдеу іске қосылады. Present Simple тақырыбында ережелік бейімдеу қолданылады."
+      ],
+      [
+        "database",
+        "ASSISTments және EdNet",
+        "ASSISTments Skill Builder оқушылардың математика тапсырмаларын орындау тарихын қамтиды. EdNet KT1 ағылшын тіліндегі TOEIC жаттығуларының әрекет журналдарын қамтиды және зерттеу модельдерін оқыту мен бағалауға пайдаланылады."
+      ],
+      [
+        "users",
+        "Оқушы мен мұғалім кабинеттері",
+        "Оқушы сабақ оқиды, тест тапсырады, материалды таңдаулыға сақтайды және өз прогресін көреді. Мұғалім өз сыныптарының нәтижелерін қарайды, оқу материалдары мен сұрақтарды өңдейді және тапсырма тағайындайды."
+      ],
+      [
+        "shield-check",
+        "Жеке деректердің қауіпсіздігі",
+        "Құпиясөздер хэштелген түрде сақталады. Оқу нәтижелеріне рөл бойынша қолжетімділік беріледі, ал мұғалім өз сыныбындағы оқушылардың нәтижелерін көреді. Оқушы деректерін жою туралы сұрауды профилінен жібере алады."
+      ],
+      [
+        "sparkles",
+        "Платформаның артықшылықтары",
+        "Оқушы бір кабинетте оқу, жаттығу және нәтижені бақылау мүмкіндігіне ие. Тақырып бойынша кері байланыс пен деңгейге сай жаттығулар мұғалімге келесі сабақты жоспарлауға көмектеседі."
+      ],
+      [
+        "languages",
+        "Үш тілдегі интерфейс",
+        "Мәзірден қазақша, орысша немесе ағылшынша интерфейсті таңдауға болады. Интерфейс тілі мен мектептегі оқу тілі жеке бапталады."
+      ]
+    ],
+    "steps": [
+      [
+        "Тіркелу",
+        "Сынып пен оқу тілін таңдаңыз."
+      ],
+      [
+        "Диагностикалық тест",
+        "Сабақтағы бастапқы тестті тапсырыңыз."
+      ],
+      [
+        "Нәтижелерді талдау",
+        "Жүйе жауаптар тарихын талдайды."
+      ],
+      [
+        "Жеке оқу материалы",
+        "Өз деңгейіңізге сай теория мен мысалдарды қараңыз."
+      ],
+      [
+        "Бейімделген тапсырмалар",
+        "Деңгейіңізге сай тапсырмаларды орындаңыз."
+      ],
+      [
+        "Оқу прогресі",
+        "Нәтижелерді кабинеттен бақылаңыз."
+      ]
+    ],
+    "help_intro": "Тіркелу, сабақ оқу, тест тапсыру және нәтижелерді қарау бойынша нұсқаулық.",
+    "guide": [
+      [
+        "user-plus",
+        "Тіркелу және кіру",
+        "Тіркелу бетінде аты-жөніңізді, электрондық поштаңызды, сыныбыңызды және оқу тіліңізді енгізіңіз. Тіркелгеннен кейін пошта мен құпиясөз арқылы кіріңіз."
+      ],
+      [
+        "book-open",
+        "Сабақ пен тестті ашу",
+        "«Пәндер» бөлімінен сынып пен пәнді таңдап, қолжетімді сабақты ашыңыз. Алдымен диагностиканы аяқтаңыз, содан кейін ұсынылған материалды қарап, бейімделген тестті бастаңыз."
+      ],
+      [
+        "calendar-days",
+        "Оқу жоспары және нәтижелер",
+        "Сабақты жоспарға қосу үшін күнін таңдаңыз. Аяқтаған соң сабақты белгілеңіз. Тест нәтижелері мен тақырыптар бойынша прогресс «Оқу нәтижелері» бөлімінде көрінеді."
+      ],
+      [
+        "users",
+        "Мұғалімге арналған нұсқаулық",
+        "Мұғалім аккаунтын әкімші ашады. Кабинетте сыныпты таңдаңыз, оқушының нәтижесін ашыңыз немесе тақырып пен тапсырмаларды таңдап, сыныпқа тағайындаңыз."
+      ]
+    ],
+    "faq_heading": "Жиі қойылатын сұрақтар",
+    "faq": [
+      [
+        "Құпиясөзді ұмытып қалсам не істеймін?",
+        "Электрондық пошта арқылы қалпына келтіру қолжетімсіз. Платформа әкімшісіне хабарласыңыз."
+      ],
+      [
+        "Сабақ неге ашылмайды?",
+        "Әр пәнде интерактивті сабақ болмауы мүмкін. Қажетті сыныпты таңдағаныңызды тексеріп, қолжетімді тақырыпты ашыңыз. Тест тапсыру үшін оқушы аккаунтына кіріңіз."
+      ],
+      [
+        "Ұсыныстар неге әртүрлі?",
+        "Ұсыныс жауаптар тарихына байланысты. Сабақтағы белгі ұсыныстың модель болжамына немесе ережелік бейімдеуге сүйенетінін көрсетеді."
+      ],
+      [
+        "Интерфейс тілін қалай ауыстырамын?",
+        "Жоғарғы мәзірден ҚАЗ, РУС немесе ENG түймесін басыңыз. Бұл мектептегі оқу тіліне әсер етпейді."
+      ],
+      [
+        "Деректеріме кім қол жеткізе алады?",
+        "Өз нәтижелеріңізді кабинеттен көресіз. Сыныбыңызға бекітілген мұғалім оқу нәтижелерін қарай алады. Деректерді жою туралы сұрауды профильден жіберіңіз."
+      ]
+    ]
+  },
+  "ru": {
+    "intro": "SmartEdu — образовательная платформа для учеников 1–11 классов. Она объединяет каталог школьных предметов, тематические уроки, диагностику и индивидуальные упражнения. Учитель может отслеживать результаты класса и назначать задания.",
+    "photo": "Школьники",
+    "workflow": "Как работает платформа",
+    "sections": [
+      [
+        "target",
+        "Цель и задачи проекта",
+        "Цель — помочь ученику определить следующий шаг в обучении. Платформа оценивает исходные знания, предлагает уровень практики и показывает результаты ученику и учителю."
+      ],
+      [
+        "compass",
+        "Актуальность платформы",
+        "У учеников одного класса может быть разный уровень подготовки. Обратная связь по теме помогает понять, что стоит повторить, а что можно изучить глубже."
+      ],
+      [
+        "graduation-cap",
+        "Возможности для 1–11 классов",
+        "В каталоге представлены предметы начальной, основной и старшей школы. В кабинете ученика предметы отображаются с учётом класса, языка обучения и доступного профиля."
+      ],
+      [
+        "library",
+        "Предметы и учебные материалы",
+        "В каталоге есть математика, языки, естественные науки и другие школьные предметы. Сейчас доступны интерактивные уроки для 5 класса по сложению обыкновенных дробей и английскому Present Simple. Уроки включают теорию, примеры и упражнения."
+      ],
+      [
+        "clipboard-list",
+        "Диагностические и интерактивные тесты",
+        "Диагностика определяет начальный уровень по теме. В тестах встречаются задания с выбором ответа, вводом числа и заполнением пропуска. В адаптивной практике сложность следующего задания зависит от предыдущих ответов."
+      ],
+      [
+        "layers",
+        "Индивидуальные учебные материалы",
+        "Система анализирует историю ответов и подбирает готовую теорию, примеры и упражнения для базовой поддержки, обычной практики или углублённой работы. Рекомендация может измениться после новых ответов."
+      ],
+      [
+        "calendar-days",
+        "Индивидуальный учебный план",
+        "План отдаёт приоритет темам, требующим дополнительной практики, и предлагает даты занятий. Ученик может выбрать дату и отметить урок как завершённый."
+      ],
+      [
+        "network",
+        "LSTM и Deep Knowledge Tracing",
+        "В подходе Deep Knowledge Tracing (DKT) LSTM оценивает вероятность следующего правильного ответа по последовательности прошлых ответов. В кабинете ученика модель применяется к теме «Сложение обыкновенных дробей» в 5 классе, когда есть хотя бы три оценённых диагностических ответа и доступен прогноз. При недостатке истории или отсутствии прогноза используется адаптация по правилам. Для Present Simple также применяется адаптация по правилам."
+      ],
+      [
+        "database",
+        "ASSISTments и EdNet",
+        "ASSISTments Skill Builder содержит историю выполнения математических заданий. EdNet KT1 содержит журналы работы с заданиями по английскому языку TOEIC и используется для обучения и оценки исследовательских моделей."
+      ],
+      [
+        "users",
+        "Кабинеты ученика и учителя",
+        "Ученик изучает уроки, проходит тесты, сохраняет материалы в избранном и следит за своим прогрессом. Учитель просматривает результаты своих классов, редактирует материалы и вопросы, назначает задания."
+      ],
+      [
+        "shield-check",
+        "Безопасность персональных данных",
+        "Пароли хранятся в виде хешей. Доступ к результатам зависит от роли, а учитель видит результаты учеников своих классов. Ученик может отправить запрос на удаление данных из профиля."
+      ],
+      [
+        "sparkles",
+        "Преимущества платформы",
+        "Уроки, практика и результаты доступны в одном кабинете. Обратная связь по теме и упражнения подходящего уровня помогают учителю планировать следующее занятие."
+      ],
+      [
+        "languages",
+        "Интерфейс на трёх языках",
+        "В меню можно выбрать казахский, русский или английский язык интерфейса. Язык интерфейса и язык обучения в школе настраиваются отдельно."
+      ]
+    ],
+    "steps": [
+      [
+        "Регистрация",
+        "Выберите класс и язык обучения."
+      ],
+      [
+        "Диагностический тест",
+        "Пройдите входной тест в уроке."
+      ],
+      [
+        "Анализ результатов",
+        "Система анализирует историю ответов."
+      ],
+      [
+        "Индивидуальные материалы",
+        "Изучите теорию и примеры своего уровня."
+      ],
+      [
+        "Адаптивные задания",
+        "Выполните задания своего уровня."
+      ],
+      [
+        "Прогресс обучения",
+        "Следите за результатами в кабинете."
+      ]
+    ],
+    "help_intro": "Как зарегистрироваться, открыть урок, пройти тест и посмотреть результаты.",
+    "guide": [
+      [
+        "user-plus",
+        "Регистрация и вход",
+        "При регистрации укажите имя, электронную почту, класс и язык обучения. После регистрации войдите с электронной почтой и паролем."
+      ],
+      [
+        "book-open",
+        "Как открыть урок и тест",
+        "В разделе «Предметы» выберите класс и предмет, затем откройте доступный урок. Завершите диагностику, изучите рекомендованный материал и запустите адаптивный тест."
+      ],
+      [
+        "calendar-days",
+        "Учебный план и результаты",
+        "Выберите дату, чтобы добавить урок в план, и отметьте урок после завершения. Результаты тестов и прогресс по темам доступны в разделе результатов обучения."
+      ],
+      [
+        "users",
+        "Инструкция для учителя",
+        "Учётную запись учителя создаёт администратор. В кабинете выберите класс, откройте результаты ученика или назначьте классу задания по выбранной теме."
+      ]
+    ],
+    "faq_heading": "Часто задаваемые вопросы",
+    "faq": [
+      [
+        "Что делать, если я забыл пароль?",
+        "Восстановление по электронной почте недоступно. Обратитесь к администратору платформы."
+      ],
+      [
+        "Почему урок не открывается?",
+        "Интерактивные уроки доступны не по всем предметам. Проверьте выбранный класс и откройте доступную тему. Для прохождения теста войдите как ученик."
+      ],
+      [
+        "Почему рекомендации различаются?",
+        "Рекомендация зависит от истории ответов. Отметка на уроке показывает, используется ли прогноз модели или адаптация по правилам."
+      ],
+      [
+        "Как изменить язык интерфейса?",
+        "Нажмите ҚАЗ, РУС или ENG в верхнем меню. Язык обучения в школе при этом сохраняется."
+      ],
+      [
+        "Кто видит мои данные?",
+        "Свои результаты вы видите в кабинете. Учитель вашего класса может просматривать учебные результаты. Запрос на удаление данных можно отправить из профиля."
+      ]
+    ]
+  },
+  "en": {
+    "intro": "SmartEdu is a learning platform for students in grades 1–11. It brings together a school subject catalog, topic-based lessons, diagnostics, and personalized practice. Teachers can assign work and follow class results.",
+    "photo": "School students",
+    "workflow": "How the platform works",
+    "sections": [
+      [
+        "target",
+        "Project goals",
+        "The project helps students identify their next learning step. It checks prior knowledge, recommends a practice level, and shows results to the student and teacher."
+      ],
+      [
+        "compass",
+        "Why it matters",
+        "Students in the same class can have different starting points. Topic-level feedback helps them decide what to review and what to explore in more depth."
+      ],
+      [
+        "graduation-cap",
+        "Learning in grades 1–11",
+        "The catalog covers primary, middle, and upper grades. The student dashboard shows subjects for the student’s grade, language of instruction, and available study track."
+      ],
+      [
+        "library",
+        "Subjects and learning materials",
+        "The catalog includes mathematics, languages, science, and other school subjects. Current interactive lessons cover adding fractions and the English Present Simple in grade 5. Lessons include theory, examples, and practice."
+      ],
+      [
+        "clipboard-list",
+        "Diagnostic and interactive tests",
+        "A diagnostic estimates the starting level for a topic. Tests can include multiple choice, numeric entry, and fill-in-the-blank questions. Adaptive practice uses earlier answers to select the difficulty of later questions."
+      ],
+      [
+        "layers",
+        "Personalized learning materials",
+        "The platform analyzes answer history and selects prepared explanations, examples, and exercises for support, standard practice, or extension. Recommendations can change as new answers are recorded."
+      ],
+      [
+        "calendar-days",
+        "Personal study plan",
+        "The plan prioritizes topics that need more practice and suggests study dates. Students can schedule lessons and mark them complete."
+      ],
+      [
+        "network",
+        "LSTM and Deep Knowledge Tracing",
+        "Deep Knowledge Tracing (DKT) uses an LSTM to estimate the likelihood of a correct next answer from earlier responses. The student dashboard uses the model for grade 5 Adding Fractions once at least three diagnostic answers have been scored and a prediction is available. That topic uses rule-based adaptation when history is insufficient or prediction is unavailable. Present Simple uses rule-based adaptation."
+      ],
+      [
+        "database",
+        "ASSISTments and EdNet",
+        "ASSISTments Skill Builder contains interaction histories for mathematics problems. EdNet KT1 contains interaction logs for English TOEIC exercises and is used to train and evaluate research models."
+      ],
+      [
+        "users",
+        "Student and teacher dashboards",
+        "Students study lessons, take tests, save favorites, and track their progress. Teachers review their classes’ results, edit materials and questions, and assign work."
+      ],
+      [
+        "shield-check",
+        "Personal data and privacy",
+        "Passwords are stored as hashes. Access to learning results is role-based, and teachers can view results for students in their own classes. Students can request data deletion from their profiles."
+      ],
+      [
+        "sparkles",
+        "Platform benefits",
+        "Lessons, practice, and results are accessible from one dashboard. Topic-level feedback and exercises at the right level help teachers plan the next lesson."
+      ],
+      [
+        "languages",
+        "Three interface languages",
+        "Switch the interface between Kazakh, Russian, and English from the menu. The interface language and the school language of instruction are separate settings."
+      ]
+    ],
+    "steps": [
+      [
+        "Register",
+        "Choose a grade and language of instruction."
+      ],
+      [
+        "Diagnostic test",
+        "Take the lesson’s initial test."
+      ],
+      [
+        "Analyze results",
+        "The platform analyzes answer history."
+      ],
+      [
+        "Personalized materials",
+        "Review explanations and examples at your level."
+      ],
+      [
+        "Adaptive practice",
+        "Try exercises suited to your level."
+      ],
+      [
+        "Track progress",
+        "Follow your results in the dashboard."
+      ]
+    ],
+    "help_intro": "Find out how to register, open lessons, take tests, and review your results.",
+    "guide": [
+      [
+        "user-plus",
+        "Create an account and sign in",
+        "Enter your name, email, grade, and language of instruction when registering. Then sign in with your email and password."
+      ],
+      [
+        "book-open",
+        "Open a lesson and start a test",
+        "In Subjects, select a grade and subject, then open an available lesson. Finish the diagnostic, review the recommended material, and start adaptive practice."
+      ],
+      [
+        "calendar-days",
+        "Study plan and results",
+        "Pick a date to schedule a lesson and mark it complete when you finish. Open Learning Results to review test scores and topic progress."
+      ],
+      [
+        "users",
+        "Teacher guide",
+        "An administrator creates teacher accounts. In your dashboard, select a class, open a student's results, or choose a topic and assign questions to the class."
+      ]
+    ],
+    "faq_heading": "Frequently asked questions",
+    "faq": [
+      [
+        "What if I forget my password?",
+        "Email recovery is unavailable. Contact your platform administrator."
+      ],
+      [
+        "Why can’t I open a lesson?",
+        "Interactive lessons are available for selected topics. Check your grade and open an available topic. Sign in as a student to take a test."
+      ],
+      [
+        "Why do recommendations differ?",
+        "Recommendations depend on answer history. The lesson label shows whether the recommendation comes from a model prediction or rule-based adaptation."
+      ],
+      [
+        "How do I change the interface language?",
+        "Select ҚАЗ, РУС, or ENG in the top navigation. Your school language of instruction stays the same."
+      ],
+      [
+        "Who can see my learning data?",
+        "You can view your results in your dashboard. The teacher assigned to your class can view your learning results. You can request deletion from your profile."
+      ]
+    ]
+  }
+} %}

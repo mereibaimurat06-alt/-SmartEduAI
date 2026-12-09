@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<section class="wrap page"><h1>{{ _('Favorites') }}</h1><div class="card">{% for topic in topics %}<a class="row" href="{{ url_for('web.lesson',topic_id=topic.id) }}">{{ tr('topic',topic.id).title }}</a>{% else %}<p>{{ _('No favorites yet.') }}</p>{% endfor %}</div></section>{% endblock %}

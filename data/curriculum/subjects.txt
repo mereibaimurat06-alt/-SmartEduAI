@@ -1,0 +1,34 @@
+alphabet|book-open|1|kk|Әліппе|Букварь (казахский)|Kazakh primer
+native|book-open|1|kk|Ана тілі|Родной язык|Native language
+primer_ru|book-open|1|ru|Букварь|Букварь|Russian primer
+kazakh|languages|2-11|kk|Қазақ тілі|Казахский язык|Kazakh language
+kazakh_ru|languages|1-11|ru|Қазақ тілі мен әдебиеті|Казахский язык и литература|Kazakh language and literature
+reading|book-open|2-4|kk|Әдебиеттік оқу|Литературное чтение|Literary reading
+reading_ru|book-open|2-4|ru|Әдебиеттік оқу|Литературное чтение|Literary reading
+kazakh_lit|book-open|5-11|kk|Қазақ әдебиеті|Казахская литература|Kazakh literature
+russian|languages|2-11|ru|Орыс тілі|Русский язык|Russian language
+russian_foreign|languages|2-11|kk|Орыс тілі мен әдебиеті|Русский язык и литература|Russian language and literature
+russian_lit|book-open|5-11|ru|Орыс әдебиеті|Русская литература|Russian literature
+english|languages|3-11|*|Ағылшын тілі|Английский язык|English
+mathematics|calculator|1-6|*|Математика|Математика|Mathematics
+algebra|calculator|7-9|*|Алгебра|Алгебра|Algebra
+analysis|calculator|10-11|*|Алгебра және анализ бастамалары|Алгебра и начала анализа|Algebra and introductory analysis
+geometry|shapes|7-11|*|Геометрия|Геометрия|Geometry
+world_studies|globe|1-4|*|Дүниетану|Познание мира|World studies
+science|microscope|1-6|*|Жаратылыстану|Естествознание|Natural science
+digital|laptop|1-4|*|Цифрлық сауаттылық|Цифровая грамотность|Digital literacy
+computing|laptop|5-11|*|Информатика|Информатика|Computer science
+music|music|1-6|*|Музыка|Музыка|Music
+art|palette|5-9|*|Көркем еңбек|Художественный труд|Art and craft
+fine_art|palette|1-4|*|Бейнелеу өнері|Изобразительное искусство|Fine art
+labor|scissors|1-4|*|Еңбекке баулу|Трудовое обучение|Craft studies
+pe|activity|1-11|*|Дене шынықтыру|Физическая культура|Physical education
+physics|atom|7-11|*|Физика|Физика|Physics
+chemistry|flask-conical|7-11|*|Химия|Химия|Chemistry
+biology|leaf|7-11|*|Биология|Биология|Biology
+geography|map|7-11|*|География|География|Geography
+kazakhstan_history|landmark|5-11|*|Қазақстан тарихы|История Казахстана|History of Kazakhstan
+world_history|landmark|5-11|*|Дүниежүзі тарихы|Всемирная история|World history
+law|scale|9-11|*|Құқық негіздері|Основы права|Foundations of law
+military|shield|10-11|*|Алғашқы әскери және технологиялық дайындық|Начальная военная и технологическая подготовка|Initial military and technological training
+global|globe|5-11|*|Жаһандық құзыреттер|Глобальные компетенции|Global competencies

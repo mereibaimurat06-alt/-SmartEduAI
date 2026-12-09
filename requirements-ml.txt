@@ -1,0 +1,10 @@
+tensorflow==2.18.1
+keras==3.8.0
+optuna==4.3.0
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.1
+seaborn==0.13.2
+joblib==1.4.2
+ipykernel==6.29.5

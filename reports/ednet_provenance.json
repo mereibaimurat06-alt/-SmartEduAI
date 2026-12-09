@@ -1,0 +1,9 @@
+{
+  "dataset": "EdNet-KT1",
+  "source": "https://github.com/riiid/ednet",
+  "original_size": 1201163816,
+  "selection": "first complete student files in public archive order",
+  "students": 1020,
+  "prefix_sha256": "2a76130a6049b96b9045d524ef33f7a375b9a1e723ab5aa6348bc728ebaa5d2f",
+  "range": "bytes=0-16777215"
+}

@@ -1,0 +1,533 @@
+# English translations for SmartEdu.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the SmartEdu project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: SmartEdu VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-10 03:50+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "A clear next step after every lesson."
+msgstr "A clear next step after every lesson."
+
+msgid "A personal learning path for every student"
+msgstr "A personal learning path for every student"
+
+msgid "About"
+msgstr "About"
+
+msgid "Accuracy"
+msgstr "Accuracy"
+
+msgid "Accuracy over time"
+msgstr "Accuracy over time"
+
+msgid "Adaptive test"
+msgstr "Adaptive test"
+
+msgid "Add question"
+msgstr "Add question"
+
+msgid "Administration"
+msgstr "Administration"
+
+msgid "All subjects"
+msgstr "All subjects"
+
+msgid "Answer breakdown"
+msgstr "Answer breakdown"
+
+msgid "Answer review"
+msgstr "Answer review"
+
+msgid "Answers"
+msgstr "Answers"
+
+msgid "Apply"
+msgstr "Apply"
+
+msgid "Artifact available"
+msgstr "Artifact available"
+
+msgid "Assignment saved."
+msgstr "Assignment saved."
+
+msgid "Assignments"
+msgstr "Assignments"
+
+msgid "Audit log"
+msgstr "Audit log"
+
+msgid "Average response time"
+msgstr "Average response time"
+
+msgid "Browse subjects"
+msgstr "Browse subjects"
+
+msgid "Catalog entry. Lessons are in preparation."
+msgstr "Catalog entry. Lessons are in preparation."
+
+msgid "Check answer"
+msgstr "Check answer"
+
+msgid "Check the form fields or use a different email address."
+msgstr "Check the form fields or use a different email address."
+
+msgid "Check your understanding"
+msgstr "Check your understanding"
+
+msgid "Choose a grade to see the subject catalog."
+msgstr "Choose a grade to see the subject catalog."
+
+msgid "Choose an option"
+msgstr "Choose an option"
+
+msgid "Choose questions"
+msgstr "Choose questions"
+
+msgid ""
+"Choose your grade when registering. Open Subjects to find available "
+"lessons and start a test."
+msgstr ""
+"Choose your grade when registering. Open Subjects to find available "
+"lessons and start a test."
+
+msgid "Class"
+msgstr "Class"
+
+msgid "Class journal"
+msgstr "Class journal"
+
+msgid "Code"
+msgstr "Code"
+
+msgid "Complete lesson"
+msgstr "Complete lesson"
+
+msgid "Completed"
+msgstr "Completed"
+
+msgid "Confirm password"
+msgstr "Confirm password"
+
+msgid "Consolidation"
+msgstr "Consolidation"
+
+msgid "Correct"
+msgstr "Correct"
+
+msgid "Correct answer"
+msgstr "Correct answer"
+
+msgid "Correct answers"
+msgstr "Correct answers"
+
+msgid "Create assignment"
+msgstr "Create assignment"
+
+msgid "Create class"
+msgstr "Create class"
+
+msgid "Create teacher"
+msgstr "Create teacher"
+
+msgid "Dashboard"
+msgstr "Dashboard"
+
+msgid "Date"
+msgstr "Date"
+
+msgid "Diagnostic test"
+msgstr "Diagnostic test"
+
+msgid "Difficulty"
+msgstr "Difficulty"
+
+msgid "Download Excel"
+msgstr "Download Excel"
+
+msgid "Download PDF"
+msgstr "Download PDF"
+
+msgid "Edit lesson"
+msgstr "Edit lesson"
+
+msgid "Email or password is incorrect."
+msgstr "Email or password is incorrect."
+
+msgid ""
+"Email recovery is unavailable. Contact the administrator for account "
+"assistance."
+msgstr ""
+"Email recovery is unavailable. Contact the administrator for account "
+"assistance."
+
+msgid "Enroll student"
+msgstr "Enroll student"
+
+msgid "Explanation"
+msgstr "Explanation"
+
+msgid "Extension"
+msgstr "Extension"
+
+msgid "External skill evaluation"
+msgstr "External skill evaluation"
+
+msgid "Extra support"
+msgstr "Extra support"
+
+msgid "Favorites"
+msgstr "Favorites"
+
+msgid "Feedback"
+msgstr "Feedback"
+
+msgid "Fill in"
+msgstr "Fill in"
+
+msgid "Find your grade"
+msgstr "Find your grade"
+
+msgid "Finish test"
+msgstr "Finish test"
+
+msgid "Follow your study plan"
+msgstr "Follow your study plan"
+
+msgid "For teachers"
+msgstr "For teachers"
+
+msgid "General"
+msgstr "General"
+
+msgid "Grade"
+msgstr "Grade"
+
+msgid "Help"
+msgstr "Help"
+
+msgid "Hide password"
+msgstr "Hide password"
+
+msgid "Home"
+msgstr "Home"
+
+msgid "How learning works"
+msgstr "How learning works"
+
+msgid "Humanities"
+msgstr "Humanities"
+
+msgid "In progress"
+msgstr "In progress"
+
+msgid "Incorrect"
+msgstr "Incorrect"
+
+msgid "Incorrect answers"
+msgstr "Incorrect answers"
+
+msgid "Incorrect option"
+msgstr "Incorrect option"
+
+msgid "Interface language"
+msgstr "Interface language"
+
+msgid "Language"
+msgstr "Language"
+
+msgid "Learning has not started yet."
+msgstr "Learning has not started yet."
+
+msgid "Learning objective"
+msgstr "Learning objective"
+
+msgid "Learning results"
+msgstr "Learning results"
+
+msgid "Lesson"
+msgstr "Lesson"
+
+msgid "Lesson details"
+msgstr "Lesson details"
+
+msgid "Lessons available"
+msgstr "Lessons available"
+
+msgid "Lower secondary"
+msgstr "Lower secondary"
+
+msgid "Model is not trained yet"
+msgstr "Model is not trained yet"
+
+msgid "Model prediction"
+msgstr "Model prediction"
+
+msgid "Model status"
+msgstr "Model status"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Navigation"
+msgstr "Navigation"
+
+msgid "Next question"
+msgstr "Next question"
+
+msgid "No assignments yet."
+msgstr "No assignments yet."
+
+msgid "No classes assigned."
+msgstr "No classes assigned."
+
+msgid "No entries yet."
+msgstr "No entries yet."
+
+msgid "No favorites yet."
+msgstr "No favorites yet."
+
+msgid "No students enrolled."
+msgstr "No students enrolled."
+
+msgid "Numeric"
+msgstr "Numeric"
+
+msgid "Open question"
+msgstr "Open question"
+
+msgid "Order the options using their labels, separated by spaces."
+msgstr "Order the options using their labels, separated by spaces."
+
+msgid "Password"
+msgstr "Password"
+
+msgid "Password help"
+msgstr "Password help"
+
+msgid "Pending review"
+msgstr "Pending review"
+
+msgid "Practice"
+msgstr "Practice"
+
+msgid "Previous question"
+msgstr "Previous question"
+
+msgid "Primary school"
+msgstr "Primary school"
+
+msgid "Privacy"
+msgstr "Privacy"
+
+msgid "Profile"
+msgstr "Profile"
+
+msgid "Question"
+msgstr "Question"
+
+msgid "Question bank"
+msgstr "Question bank"
+
+msgid "Questions"
+msgstr "Questions"
+
+msgid "Read a lesson and practise with tasks matched to your recent answers."
+msgstr "Read a lesson and practise with tasks matched to your recent answers."
+
+msgid "Recent tests"
+msgstr "Recent tests"
+
+msgid "Register"
+msgstr "Register"
+
+msgid "Remember me"
+msgstr "Remember me"
+
+msgid "Remove favorite"
+msgstr "Remove favorite"
+
+msgid "Request data deletion"
+msgstr "Request data deletion"
+
+msgid "Result"
+msgstr "Result"
+
+msgid "Review lesson"
+msgstr "Review lesson"
+
+msgid "Review test"
+msgstr "Review test"
+
+msgid "Review your results and share progress with your assigned teacher."
+msgstr "Review your results and share progress with your assigned teacher."
+
+msgid "Rule-based recommendation"
+msgstr "Rule-based recommendation"
+
+msgid "Save"
+msgstr "Save"
+
+msgid "Save and continue"
+msgstr "Save and continue"
+
+msgid "Save failed"
+msgstr "Save failed"
+
+msgid "Save to favorites"
+msgstr "Save to favorites"
+
+msgid "Saved"
+msgstr "Saved"
+
+msgid "Scheduled"
+msgstr "Scheduled"
+
+msgid "School language"
+msgstr "School language"
+
+msgid "School learning platform"
+msgstr "School learning platform"
+
+msgid "School students working together in class"
+msgstr "School students working together in class"
+
+msgid "Show password"
+msgstr "Show password"
+
+msgid "Sign in"
+msgstr "Sign in"
+
+msgid "Sign out"
+msgstr "Sign out"
+
+msgid "Single choice"
+msgstr "Single choice"
+
+msgid "Skip to content"
+msgstr "Skip to content"
+
+msgid ""
+"SmartEdu stores your name, email, grade, language preferences, and "
+"learning activity. Your assigned teacher can view learning results. You "
+"can submit a deletion request from your profile."
+msgstr ""
+"SmartEdu stores your name, email, grade, language preferences, and "
+"learning activity. Your assigned teacher can view learning results. You "
+"can submit a deletion request from your profile."
+
+msgid ""
+"SmartEdu uses recent exercise results to recommend lessons and practice "
+"for the student’s grade."
+msgstr ""
+"SmartEdu uses recent exercise results to recommend lessons and practice "
+"for the student’s grade."
+
+msgid "Start learning"
+msgstr "Start learning"
+
+msgid "Start test"
+msgstr "Start test"
+
+msgid "Start with a diagnostic test to see which topics need practice."
+msgstr "Start with a diagnostic test to see which topics need practice."
+
+msgid "Student"
+msgstr "Student"
+
+msgid "Study plan"
+msgstr "Study plan"
+
+msgid ""
+"Study school subjects at your own pace. Find what to review, practise "
+"with interactive tasks, and see how your understanding develops."
+msgstr ""
+"Study school subjects at your own pace. Find what to review, practise "
+"with interactive tasks, and see how your understanding develops."
+
+msgid "Study track"
+msgstr "Study track"
+
+msgid "Subject"
+msgstr "Subject"
+
+msgid "Subject results"
+msgstr "Subject results"
+
+msgid "Subjects"
+msgstr "Subjects"
+
+msgid "Teacher"
+msgstr "Teacher"
+
+msgid "Teacher dashboard"
+msgstr "Teacher dashboard"
+
+msgid "Term"
+msgstr "Term"
+
+msgid "Terms"
+msgstr "Terms"
+
+msgid "Text analysis"
+msgstr "Text analysis"
+
+msgid "The request could not be completed."
+msgstr "The request could not be completed."
+
+msgid "This material is available in another language."
+msgstr "This material is available in another language."
+
+msgid "Topic"
+msgstr "Topic"
+
+msgid "Track your progress"
+msgstr "Track your progress"
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Unanswered"
+msgstr "Unanswered"
+
+msgid "Upper secondary"
+msgstr "Upper secondary"
+
+msgid ""
+"Use SmartEdu for school practice. Learning recommendations are advisory "
+"and may be adjusted by an educator."
+msgstr ""
+"Use SmartEdu for school practice. Learning recommendations are advisory "
+"and may be adjusted by an educator."
+
+msgid "View class results, prepare questions, and assign lessons and practice."
+msgstr "View class results, prepare questions, and assign lessons and practice."
+
+msgid "Welcome"
+msgstr "Welcome"
+
+msgid "Worked examples"
+msgstr "Worked examples"
+
+msgid "Your answer"
+msgstr "Your answer"
+
+msgid "Your deletion request was recorded."
+msgstr "Your deletion request was recorded."
+
+msgid "grade"
+msgstr "grade"
+

@@ -1,0 +1,536 @@
+# Kazakh translations for SmartEdu.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the SmartEdu project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: SmartEdu VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-10 03:50+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: kk\n"
+"Language-Team: kk <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "A clear next step after every lesson."
+msgstr "Әр сабақтан кейінгі келесі қадам белгілі."
+
+msgid "A personal learning path for every student"
+msgstr "Әр оқушыға жеке оқу жолы"
+
+msgid "About"
+msgstr "Платформа туралы"
+
+msgid "Accuracy"
+msgstr "Дұрыс жауаптар үлесі"
+
+msgid "Accuracy over time"
+msgstr "Дұрыс жауаптар динамикасы"
+
+msgid "Adaptive test"
+msgstr "Бейімделген тест"
+
+msgid "Add question"
+msgstr "Сұрақ қосу"
+
+msgid "Administration"
+msgstr "Әкімші кабинеті"
+
+msgid "All subjects"
+msgstr "Барлық пәндер"
+
+msgid "Answer breakdown"
+msgstr "Жауаптар арақатынасы"
+
+msgid "Answer review"
+msgstr "Жауаптарды талдау"
+
+msgid "Answers"
+msgstr "Жауаптар"
+
+msgid "Apply"
+msgstr "Қолдану"
+
+msgid "Artifact available"
+msgstr "Модель файлы бар"
+
+msgid "Assignment saved."
+msgstr "Тапсырма сақталды."
+
+msgid "Assignments"
+msgstr "Тапсырмалар"
+
+msgid "Audit log"
+msgstr "Аудит журналы"
+
+msgid "Average response time"
+msgstr "Жауап берудің орташа уақыты"
+
+msgid "Browse subjects"
+msgstr "Пәндерді қарау"
+
+msgid "Catalog entry. Lessons are in preparation."
+msgstr "Каталогта бар. Сабақтар әзірленіп жатыр."
+
+msgid "Check answer"
+msgstr "Жауапты тексеру"
+
+msgid "Check the form fields or use a different email address."
+msgstr "Өрістерді тексеріңіз немесе басқа пошта мекенжайын пайдаланыңыз."
+
+msgid "Check your understanding"
+msgstr "Біліміңізді тексеріңіз"
+
+msgid "Choose a grade to see the subject catalog."
+msgstr "Пәндер каталогын ашу үшін сыныпты таңдаңыз."
+
+msgid "Choose an option"
+msgstr "Нұсқаны таңдаңыз"
+
+msgid "Choose questions"
+msgstr "Сұрақтарды таңдау"
+
+msgid ""
+"Choose your grade when registering. Open Subjects to find available "
+"lessons and start a test."
+msgstr ""
+"Тіркелгенде сыныбыңызды таңдаңыз. Қолжетімді сабақтарды ашып, тест бастау"
+" үшін «Пәндер» бөліміне өтіңіз."
+
+msgid "Class"
+msgstr "Сынып тобы"
+
+msgid "Class journal"
+msgstr "Сынып журналы"
+
+msgid "Code"
+msgstr "Код"
+
+msgid "Complete lesson"
+msgstr "Сабақты аяқтау"
+
+msgid "Completed"
+msgstr "Аяқталды"
+
+msgid "Confirm password"
+msgstr "Құпиясөзді растау"
+
+msgid "Consolidation"
+msgstr "Бекіту"
+
+msgid "Correct"
+msgstr "Дұрыс"
+
+msgid "Correct answer"
+msgstr "Дұрыс жауап"
+
+msgid "Correct answers"
+msgstr "Дұрыс жауаптар"
+
+msgid "Create assignment"
+msgstr "Тапсырма құру"
+
+msgid "Create class"
+msgstr "Сынып құру"
+
+msgid "Create teacher"
+msgstr "Мұғалім тіркеу"
+
+msgid "Dashboard"
+msgstr "Жеке кабинет"
+
+msgid "Date"
+msgstr "Күні"
+
+msgid "Diagnostic test"
+msgstr "Диагностикалық тест"
+
+msgid "Difficulty"
+msgstr "Күрделілік"
+
+msgid "Download Excel"
+msgstr "Excel жүктеу"
+
+msgid "Download PDF"
+msgstr "PDF жүктеу"
+
+msgid "Edit lesson"
+msgstr "Сабақты өңдеу"
+
+msgid "Email or password is incorrect."
+msgstr "Пошта немесе құпиясөз қате."
+
+msgid ""
+"Email recovery is unavailable. Contact the administrator for account "
+"assistance."
+msgstr ""
+"Электрондық пошта арқылы қалпына келтіру қолжетімсіз. Аккаунт бойынша "
+"көмек үшін әкімшіге жүгініңіз."
+
+msgid "Enroll student"
+msgstr "Оқушыны сыныпқа қосу"
+
+msgid "Explanation"
+msgstr "Түсіндірме"
+
+msgid "Extension"
+msgstr "Тереңдету"
+
+msgid "External skill evaluation"
+msgstr "Сыртқы дағды бойынша бағалау"
+
+msgid "Extra support"
+msgstr "Қосымша қолдау"
+
+msgid "Favorites"
+msgstr "Таңдаулылар"
+
+msgid "Feedback"
+msgstr "Кері байланыс"
+
+msgid "Fill in"
+msgstr "Бос орынды толтыру"
+
+msgid "Find your grade"
+msgstr "Сыныбыңызды таңдаңыз"
+
+msgid "Finish test"
+msgstr "Тестті аяқтау"
+
+msgid "Follow your study plan"
+msgstr "Оқу жоспарын орындаңыз"
+
+msgid "For teachers"
+msgstr "Мұғалімдерге"
+
+msgid "General"
+msgstr "Жалпы"
+
+msgid "Grade"
+msgstr "Сынып"
+
+msgid "Help"
+msgstr "Көмек"
+
+msgid "Hide password"
+msgstr "Құпиясөзді жасыру"
+
+msgid "Home"
+msgstr "Басты бет"
+
+msgid "How learning works"
+msgstr "Оқу қалай жүреді?"
+
+msgid "Humanities"
+msgstr "Гуманитарлық"
+
+msgid "In progress"
+msgstr "Орындалуда"
+
+msgid "Incorrect"
+msgstr "Қате"
+
+msgid "Incorrect answers"
+msgstr "Қате жауаптар"
+
+msgid "Incorrect option"
+msgstr "Қате жауап нұсқасы"
+
+msgid "Interface language"
+msgstr "Интерфейс тілі"
+
+msgid "Language"
+msgstr "Тіл"
+
+msgid "Learning has not started yet."
+msgstr "Оқу әлі басталған жоқ."
+
+msgid "Learning objective"
+msgstr "Оқу мақсаты"
+
+msgid "Learning results"
+msgstr "Оқу нәтижелері"
+
+msgid "Lesson"
+msgstr "Сабақ"
+
+msgid "Lesson details"
+msgstr "Сабақ туралы"
+
+msgid "Lessons available"
+msgstr "қолжетімді сабақ"
+
+msgid "Lower secondary"
+msgstr "Негізгі орта мектеп"
+
+msgid "Model is not trained yet"
+msgstr "Модель әлі оқытылмаған"
+
+msgid "Model prediction"
+msgstr "Модель болжамы"
+
+msgid "Model status"
+msgstr "Модель күйі"
+
+msgid "Name"
+msgstr "Аты-жөні"
+
+msgid "Navigation"
+msgstr "Мәзір"
+
+msgid "Next question"
+msgstr "Келесі сұрақ"
+
+msgid "No assignments yet."
+msgstr "Тапсырмалар әлі берілген жоқ."
+
+msgid "No classes assigned."
+msgstr "Сыныптар әлі бекітілмеген."
+
+msgid "No entries yet."
+msgstr "Жазбалар әлі жоқ."
+
+msgid "No favorites yet."
+msgstr "Таңдаулы сабақтар әлі жоқ."
+
+msgid "No students enrolled."
+msgstr "Сыныпта оқушы жоқ."
+
+msgid "Numeric"
+msgstr "Сандық жауап"
+
+msgid "Open question"
+msgstr "Ашық сұрақ"
+
+msgid "Order the options using their labels, separated by spaces."
+msgstr "Нұсқа белгілерін ретімен бос орын арқылы жазыңыз."
+
+msgid "Password"
+msgstr "Құпиясөз"
+
+msgid "Password help"
+msgstr "Құпиясөз бойынша көмек"
+
+msgid "Pending review"
+msgstr "Тексеру күтілуде"
+
+msgid "Practice"
+msgstr "Жаттығу"
+
+msgid "Previous question"
+msgstr "Алдыңғы сұрақ"
+
+msgid "Primary school"
+msgstr "Бастауыш мектеп"
+
+msgid "Privacy"
+msgstr "Құпиялылық"
+
+msgid "Profile"
+msgstr "Профиль"
+
+msgid "Question"
+msgstr "Сұрақ"
+
+msgid "Question bank"
+msgstr "Сұрақтар қоры"
+
+msgid "Questions"
+msgstr "Сұрақтар"
+
+msgid "Read a lesson and practise with tasks matched to your recent answers."
+msgstr "Сабақты оқып, соңғы жауаптарыңызға сай тапсырмаларды орындаңыз."
+
+msgid "Recent tests"
+msgstr "Соңғы тесттер"
+
+msgid "Register"
+msgstr "Тіркелу"
+
+msgid "Remember me"
+msgstr "Мені есте сақтау"
+
+msgid "Remove favorite"
+msgstr "Таңдаулылардан алып тастау"
+
+msgid "Request data deletion"
+msgstr "Деректерді жоюды сұрау"
+
+msgid "Result"
+msgstr "Нәтиже"
+
+msgid "Review lesson"
+msgstr "Сабақты қайталау"
+
+msgid "Review test"
+msgstr "Қайталау тесті"
+
+msgid "Review your results and share progress with your assigned teacher."
+msgstr "Нәтижелеріңізді қарап, оқу барысын бекітілген мұғаліммен талқылаңыз."
+
+msgid "Rule-based recommendation"
+msgstr "Ережеге негізделген ұсыныс"
+
+msgid "Save"
+msgstr "Сақтау"
+
+msgid "Save and continue"
+msgstr "Сақтау және жалғастыру"
+
+msgid "Save failed"
+msgstr "Сақтау сәтсіз аяқталды"
+
+msgid "Save to favorites"
+msgstr "Таңдаулыларға қосу"
+
+msgid "Saved"
+msgstr "Сақталды"
+
+msgid "Scheduled"
+msgstr "Жоспарланған"
+
+msgid "School language"
+msgstr "Оқыту тілі"
+
+msgid "School learning platform"
+msgstr "Мектепке арналған оқу платформасы"
+
+msgid "School students working together in class"
+msgstr "Сабақта бірге жұмыс істеп отырған оқушылар"
+
+msgid "Show password"
+msgstr "Құпиясөзді көрсету"
+
+msgid "Sign in"
+msgstr "Кіру"
+
+msgid "Sign out"
+msgstr "Шығу"
+
+msgid "Single choice"
+msgstr "Бір дұрыс жауап"
+
+msgid "Skip to content"
+msgstr "Мазмұнға өту"
+
+msgid ""
+"SmartEdu stores your name, email, grade, language preferences, and "
+"learning activity. Your assigned teacher can view learning results. You "
+"can submit a deletion request from your profile."
+msgstr ""
+"SmartEdu аты-жөніңізді, поштаңызды, сыныбыңызды, тіл таңдауыңызды және "
+"оқу әрекеттерін сақтайды. Бекітілген мұғалім оқу нәтижелерін көре алады. "
+"Деректерді жоюға сұрауды профильден беруге болады."
+
+msgid ""
+"SmartEdu uses recent exercise results to recommend lessons and practice "
+"for the student’s grade."
+msgstr ""
+"SmartEdu сабақ пен тапсырманы оқушының сыныбы және соңғы нәтижелері "
+"бойынша ұсынады."
+
+msgid "Start learning"
+msgstr "Оқуды бастау"
+
+msgid "Start test"
+msgstr "Тестті бастау"
+
+msgid "Start with a diagnostic test to see which topics need practice."
+msgstr "Қосымша жаттығу қажет тақырыптарды диагностикалық тест арқылы анықтаңыз."
+
+msgid "Student"
+msgstr "Оқушы"
+
+msgid "Study plan"
+msgstr "Жеке оқу жоспары"
+
+msgid ""
+"Study school subjects at your own pace. Find what to review, practise "
+"with interactive tasks, and see how your understanding develops."
+msgstr ""
+"Мектеп пәндерін өз қарқыныңызбен оқыңыз. Қайталауға арналған тақырыптарды"
+" тауып, интерактивті тапсырмалар орындаңыз және оқу нәтижелеріңізді "
+"бақылаңыз."
+
+msgid "Study track"
+msgstr "Оқу бағыты"
+
+msgid "Subject"
+msgstr "Пән"
+
+msgid "Subject results"
+msgstr "Пәндер бойынша нәтижелер"
+
+msgid "Subjects"
+msgstr "Пәндер"
+
+msgid "Teacher"
+msgstr "Мұғалім"
+
+msgid "Teacher dashboard"
+msgstr "Мұғалім кабинеті"
+
+msgid "Term"
+msgstr "Тоқсан"
+
+msgid "Terms"
+msgstr "Пайдалану шарттары"
+
+msgid "Text analysis"
+msgstr "Мәтінді талдау"
+
+msgid "The request could not be completed."
+msgstr "Сұрауды орындау мүмкін болмады."
+
+msgid "This material is available in another language."
+msgstr "Бұл материал басқа тілде қолжетімді."
+
+msgid "Topic"
+msgstr "Тақырып"
+
+msgid "Track your progress"
+msgstr "Нәтижелеріңізді бақылаңыз"
+
+msgid "Type"
+msgstr "Түрі"
+
+msgid "Unanswered"
+msgstr "Жауап берілмеген"
+
+msgid "Upper secondary"
+msgstr "Жалпы орта мектеп"
+
+msgid ""
+"Use SmartEdu for school practice. Learning recommendations are advisory "
+"and may be adjusted by an educator."
+msgstr ""
+"SmartEdu платформасын оқу жаттығуларына пайдаланыңыз. Оқу ұсыныстарын "
+"мұғалім өзгерте алады."
+
+msgid "View class results, prepare questions, and assign lessons and practice."
+msgstr ""
+"Сынып нәтижелерін қараңыз, сұрақтар дайындаңыз және оқу тапсырмаларын "
+"беріңіз."
+
+msgid "Welcome"
+msgstr "Қош келдіңіз"
+
+msgid "Worked examples"
+msgstr "Есептердің шығарылуы"
+
+msgid "Your answer"
+msgstr "Жауабыңыз"
+
+msgid "Your deletion request was recorded."
+msgstr "Деректерді жою туралы сұрауыңыз тіркелді."
+
+msgid "grade"
+msgstr "сынып"
+

@@ -1,0 +1,1 @@
+Edge smoke passed: desktop and mobile layout, hero image, login, lesson, diagnostic test, autosave, language persistence, results chart, no uncaught JavaScript exceptions.

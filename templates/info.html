@@ -1,0 +1,81 @@
+{% extends 'base.html' %}
+{% from 'info_copy.html' import copy %}
+{% block title %}{{ _(page|capitalize) }} · SmartEdu{% endblock %}
+{% block head %}
+  {% if page in ('about', 'help') %}<link rel="stylesheet" href="{{ url_for('static', filename='info.css') }}">{% endif %}
+{% endblock %}
+{% block content %}
+{% set content = copy.get(locale, copy.en) %}
+{% if page == 'about' %}
+<div class="wrap page info-page">
+  <header class="card info-hero">
+    <div>
+      <h1>{{ _('About') }}</h1>
+      <p>{{ content.intro }}</p>
+      <div class="actions">
+        <a class="button" href="{{ url_for('web.subjects') }}">{{ icon('book-open') }}{{ _('Subjects') }}</a>
+        <a class="button outline" href="{{ url_for('web.info', page='help') }}">{{ _('Help') }}</a>
+      </div>
+    </div>
+    <img src="{{ url_for('static', filename='images/school-students.webp') }}" alt="{{ content.photo }}">
+  </header>
+  <div class="info-grid">
+    {% for icon_name, heading, body in content.sections[:6] %}
+    <section class="card"><div class="tile-icon">{{ icon(icon_name) }}</div><h2>{{ heading }}</h2><p>{{ body }}</p></section>
+    {% endfor %}
+  </div>
+  <section class="card info-workflow">
+    <h2>{{ content.workflow }}</h2>
+    <ol class="info-flow">
+      {% for icon_name in ['user-plus', 'clipboard-list', 'chart-column', 'book-open', 'list-checks', 'trending-up'] %}
+      <li>
+        <div class="tile-icon">{{ icon(icon_name) }}</div>
+        <strong>{{ content.steps[loop.index0][0] }}</strong>
+        <p>{{ content.steps[loop.index0][1] }}</p>
+        {% if not loop.last %}<span class="info-arrow">{{ icon('arrow-right') }}</span>{% endif %}
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+  <div class="info-grid">
+    {% for icon_name, heading, body in content.sections[6:] %}
+    <section class="card"><div class="tile-icon">{{ icon(icon_name) }}</div><h2>{{ heading }}</h2><p>{{ body }}</p>
+      {% if icon_name == 'database' %}
+      <ul class="info-links">
+        <li><a href="https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data/skill-builder-data-2009-2010">ASSISTments Skill Builder</a></li>
+        <li><a href="https://github.com/riiid/ednet">EdNet KT1</a></li>
+      </ul>
+      {% elif icon_name == 'shield-check' %}
+      <a href="{{ url_for('web.info', page='privacy') }}">{{ _('Privacy') }}</a>
+      {% endif %}
+    </section>
+    {% endfor %}
+  </div>
+</div>
+{% elif page == 'help' %}
+<div class="wrap page info-page">
+  <header class="card">
+    <h1>{{ _('Help') }}</h1><p>{{ content.help_intro }}</p>
+    <div class="actions">
+      <a class="button" href="{{ url_for('web.dashboard' if current_user.is_authenticated else 'web.register') }}">{{ icon('arrow-right') }}{{ _('Dashboard') if current_user.is_authenticated else _('Register') }}</a>
+      <a class="button outline" href="{{ url_for('web.subjects') }}">{{ _('Subjects') }}</a>
+    </div>
+  </header>
+  <div class="info-grid">
+    {% for icon_name, heading, body in content.guide %}
+    <section class="card"><div class="tile-icon">{{ icon(icon_name) }}</div><h2>{{ heading }}</h2><p>{{ body }}</p></section>
+    {% endfor %}
+  </div>
+  <section class="card info-faq">
+    <h2>{{ content.faq_heading }}</h2>
+    {% for question, answer in content.faq %}
+    <details><summary>{{ question }}</summary><p>{{ answer }}</p></details>
+    {% endfor %}
+  </section>
+</div>
+{% else %}
+<section class="wrap page"><article class="card">
+{% if page == 'privacy' %}<h1>{{ _('Privacy') }}</h1><p>{{ _('SmartEdu stores your name, email, grade, language preferences, and learning activity. Your assigned teacher can view learning results. You can submit a deletion request from your profile.') }}</p>{% else %}<h1>{{ _('Terms') }}</h1><p>{{ _('Use SmartEdu for school practice. Learning recommendations are advisory and may be adjusted by an educator.') }}</p>{% endif %}
+</article></section>
+{% endif %}
+{% endblock %}

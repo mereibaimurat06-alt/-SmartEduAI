@@ -1,0 +1,2 @@
+mathematics: saved model loaded, real test features (50, 7), probability in [0, 1]. Inference service verified with an in-memory mapping.
+english: saved model loaded, real test features (50, 7), probability in [0, 1]. Inference service verified with an in-memory mapping.

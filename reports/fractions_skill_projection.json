@@ -1,0 +1,31 @@
+{
+  "skill": "assistments:280",
+  "holdout_targets": 123,
+  "holdout_students": 19,
+  "threshold": 0.5,
+  "scope": "Original ASSISTments holdout only; diagnostic projection without external item IDs; minimum three earlier skill events; no selection.",
+  "prediction": {
+    "accuracy": 0.8211382113821138,
+    "precision": 0.7802197802197802,
+    "recall": 0.9726027397260274,
+    "f1": 0.8658536585365854,
+    "roc_auc": 0.8101369863013698,
+    "balanced_accuracy": 0.7863013698630137,
+    "pr_auc": 0.8253690930606539,
+    "log_loss": 0.4928020815033949,
+    "binary_crossentropy": 0.4928020815033949,
+    "brier": 0.1560566197527636
+  },
+  "rules": {
+    "accuracy": 0.7560975609756098,
+    "precision": 0.7654320987654321,
+    "recall": 0.8493150684931506,
+    "f1": 0.8051948051948052,
+    "roc_auc": 0.814931506849315,
+    "balanced_accuracy": 0.7346575342465753,
+    "pr_auc": 0.8321114716552969,
+    "log_loss": 0.5180146875455284,
+    "binary_crossentropy": 0.5180146875455284,
+    "brier": 0.1695089537720501
+  }
+}

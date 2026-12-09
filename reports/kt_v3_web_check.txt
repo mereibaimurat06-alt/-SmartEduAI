@@ -1,0 +1,1 @@
+SQLite integrity, live Flask health, authenticated admin dashboard, and both v3 test accuracy values verified.
