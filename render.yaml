@@ -3,7 +3,7 @@ services:
     name: smartedu-ai
     runtime: python
     plan: free
-    buildCommand: pip install -r requirements.txt gunicorn==27.0.1
+    buildCommand: pip install -r requirements.txt gunicorn==27.0.1 "psycopg[binary]==3.3.10"
     startCommand: python -m flask --app run db upgrade && python -m flask --app run seed && python -m flask --app run seed-hosted-teacher && gunicorn --workers 1 --threads 4 --bind "0.0.0.0:$PORT" run:app
     healthCheckPath: /health
     envVars:
@@ -11,3 +11,5 @@ services:
         generateValue: true
       - key: SMARTEDU_TEACHER_PASSWORD
         generateValue: true
+      - key: SMARTEDU_HOSTED_CLASS_ENROLLMENT
+        value: "1"

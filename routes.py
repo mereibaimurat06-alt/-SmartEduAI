@@ -2,7 +2,7 @@ import re
 from datetime import date
 from functools import wraps
 
-from flask import Blueprint, abort, flash, redirect, render_template, request, session, url_for
+from flask import Blueprint, abort, current_app, flash, redirect, render_template, request, session, url_for
 from flask_babel import gettext as _
 from flask_login import current_user, login_required, login_user, logout_user
 from sqlalchemy.exc import IntegrityError
@@ -74,6 +74,16 @@ def create_user(form, user_role="student"):
     user.set_password(password)
     db.session.add(user)
     try:
+        if user_role == "student" and grade == 5 and current_app.config["HOSTED_CLASS_ENROLLMENT"]:
+            group = db.session.scalar(
+                db.select(Classroom).join(User, Classroom.teacher_id == User.id).where(
+                    User.email == "teacher@smartedu.test", User.role == "teacher",
+                    Classroom.grade == grade, Classroom.name == "5А",
+                )
+            )
+            if group is not None:
+                db.session.flush()
+                db.session.add(Enrollment(class_id=group.id, student_id=user.id))
         db.session.commit()
     except IntegrityError:
         db.session.rollback()

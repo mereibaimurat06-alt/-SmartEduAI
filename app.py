@@ -101,7 +101,7 @@ def create_app(overrides=None):
     @click.option("--password", envvar="SMARTEDU_TEACHER_PASSWORD", required=True, hide_input=True)
     def seed_hosted_teacher(password):
         """Provision the hosted demonstration teacher and its class."""
-        from database import Classroom
+        from database import Classroom, Enrollment
 
         if not 16 <= len(password) <= 128:
             raise click.ClickException("Set SMARTEDU_TEACHER_PASSWORD to a 16–128 character secret.")
@@ -119,7 +119,13 @@ def create_app(overrides=None):
 
         group = db.session.scalar(db.select(Classroom).filter_by(teacher_id=teacher.id, name="5А"))
         if group is None:
-            db.session.add(Classroom(teacher_id=teacher.id, name="5А", grade=5))
+            group = Classroom(teacher_id=teacher.id, name="5А", grade=5)
+            db.session.add(group)
+            db.session.flush()
+        if app.config["HOSTED_CLASS_ENROLLMENT"] and group.grade == 5:
+            assigned = db.select(Enrollment.student_id).where(Enrollment.student_id == User.id).exists()
+            students = db.session.scalars(db.select(User.id).where(User.role == "student", User.grade == 5, ~assigned))
+            db.session.add_all(Enrollment(class_id=group.id, student_id=student_id) for student_id in students)
         db.session.commit()
         click.echo("Hosted teacher is ready.")
 
