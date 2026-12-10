@@ -97,6 +97,32 @@ def create_app(overrides=None):
         db.session.commit()
         click.echo("Password updated.")
 
+    @app.cli.command("seed-hosted-teacher")
+    @click.option("--password", envvar="SMARTEDU_TEACHER_PASSWORD", required=True, hide_input=True)
+    def seed_hosted_teacher(password):
+        """Provision the hosted demonstration teacher and its class."""
+        from database import Classroom
+
+        if not 16 <= len(password) <= 128:
+            raise click.ClickException("Set SMARTEDU_TEACHER_PASSWORD to a 16–128 character secret.")
+        email = "teacher@smartedu.test"
+        teacher = db.session.scalar(db.select(User).filter_by(email=email))
+        if teacher is None:
+            teacher = User(email=email, name="SmartEdu Teacher", role="teacher")
+            teacher.set_password(password)
+            db.session.add(teacher)
+            db.session.flush()
+        elif teacher.role != "teacher":
+            raise click.ClickException("The hosted teacher email belongs to an existing non-teacher account.")
+        elif not teacher.valid_password(password):
+            teacher.set_password(password)
+
+        group = db.session.scalar(db.select(Classroom).filter_by(teacher_id=teacher.id, name="5А"))
+        if group is None:
+            db.session.add(Classroom(teacher_id=teacher.id, name="5А", grade=5))
+        db.session.commit()
+        click.echo("Hosted teacher is ready.")
+
     @app.get("/health")
     def health():
         db.session.execute(db.text("SELECT 1"))
